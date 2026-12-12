@@ -162,7 +162,7 @@
                             </defs>
                         </svg>
                     </span>
-                    <div class="tile-title">Overseerr</div>
+                    <div class="tile-title">Seerr</div>
                     <div class="tile-sub">Acer tunnel to the Ryzen PC</div>
                 </a>
                 <a class="qb-tile" href="https://qb.badenhorstfamily.co.za">
@@ -203,13 +203,13 @@
         <details class="info">
             <summary>Important info</summary>
             <div class="info-body">
-                <p>Home Assistant, Overseerr, and qBittorrent open through Cloudflare Tunnel on the Acer Aspire (<code>ab-aspire-e1-571</code>, 192.168.10.70). The laptop has to be on the home Wi-Fi and awake. If a public name fails, start there.</p>
+                <p>Home Assistant, Seerr, and qBittorrent open through Cloudflare Tunnel on the Acer Aspire (<code>ab-aspire-e1-571</code>, 192.168.10.35). The laptop has to be on the home Wi-Fi and awake. If a public name fails, start there.</p>
                 <h3>Home Assistant</h3>
                 <p>Public name <code>https://ha.badenhorstfamily.co.za</code>. The phone app external address is that https URL. Home Assistant is the VirtualBox VM on the Acer at 192.168.10.49. Nginx on the VM receives the tunnel on port 80.</p>
                 <p>Tunnel <code>thornvalley-homeassistant</code>. The connector is the systemd service <code>cloudflared-ha</code> on the Acer. Do not run that connector on the Mac, and do not hang Home Assistant on <code>col7-tunnel</code>.</p>
                 <p>Cloudflare Access is bypassed for this hostname only. Home Assistant’s own login is the gate. Do not use <code>ha.thornvalley.badenhorstfamily.co.za</code>. The free certificate does not cover it.</p>
-                <h3>Overseerr and qBittorrent</h3>
-                <p>Public names <code>overs.badenhorstfamily.co.za</code> and <code>qb.badenhorstfamily.co.za</code>. Both apps run on the Ryzen PC at 192.168.10.213. Overseerr is port 5055. qBittorrent is port 8000. Keep that address stable.</p>
+                <h3>Seerr and qBittorrent</h3>
+                <p>Public names <code>overs.badenhorstfamily.co.za</code> and <code>qb.badenhorstfamily.co.za</code>. Both apps run on the Ryzen PC at 192.168.10.81. Seerr is port 5055. qBittorrent is port 8000. Keep that address stable.</p>
                 <p>Tunnel <code>col7-tunnel</code> is locally managed. The live config is <code>/etc/cloudflared/config.yml</code> on the Acer, started by <code>cloudflared.service</code>. Change that file and restart the service. Dashboard edits do not apply. A signed-out visit still stops at the family Cloudflare Access login.</p>
                 <h3>Colonial Monitor</h3>
                 <p><code>colonial-monitor.ajbadenhorst.workers.dev</code> is a Cloudflare Worker. It does not run on the Acer.</p>
